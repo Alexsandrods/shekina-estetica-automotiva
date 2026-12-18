@@ -43,7 +43,7 @@ section { padding: 120px 0; position: relative; }
 .top.solid { background: rgba(10,10,11,.82); backdrop-filter: blur(14px); border-color: var(--line); }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
 .brand { display: flex; align-items: center; gap: 12px; }
-.brand img { height: 44px; width: auto; max-width: 160px; object-fit: contain; }
+.brand img { height: 52px; width: auto; max-width: 160px; object-fit: contain; }
 .brand .wordmark { font: 700 20px/1 var(--display); font-stretch: 125%; letter-spacing: .04em; }
 .brand .wordmark small { display: block; font: 500 10px/1.6 var(--body); letter-spacing: .3em; text-transform: uppercase; color: var(--muted); }
 .nav { display: flex; gap: 30px; font-size: 14px; color: var(--muted); }

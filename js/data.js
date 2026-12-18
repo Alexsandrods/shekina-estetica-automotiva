@@ -9,7 +9,7 @@ window.DEFAULT_CONFIG = {
     address: "Endereço da loja — configure no painel",
     instagram: "shekinaesteticaautomotiva",
     mapsUrl: "",
-    logo: "",                       // envie a logo pelo painel (Marca e contato)
+    logo: "img/logo.png",           // pode trocar pelo painel (Marca e contato)
     pin: "1234"                     // senha do painel no modo local
   },
 
